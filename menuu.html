@@ -1,0 +1,42 @@
+<style>
+    .navbar {
+        background-color: #f8f9fa;
+        border: 1px solid #ddd;
+        padding: 10px;
+        margin-bottom: 20px;
+        display: flex;
+        gap: 15px;
+        list-style: none;
+    }
+    .navbar a {
+        text-decoration: none;
+        color: #007bff;
+        padding: 5px 10px;
+        border: 1px solid transparent;
+    }
+    .navbar a:hover {
+        background-color: #00e1ff;
+        color: white;
+        border-radius: 4px;
+    }
+    .navbar .active {
+        background-color: #00c3ff;
+        color: white;
+        border-radius: 4px;
+        font-weight: bold;
+    }
+    .logout {
+        margin-left: auto;
+        color: red !important;
+    }
+</style>
+
+<ul class="navbar">
+    <li><a href="index.php" class="active">Home</a></li>
+    <li><a href="pengguna.php">Pengguna</a></li>
+    <li><a href="jabatan.php">Jabatan</a></li>
+    <li><a href="karyawan.php">Karyawan</a></li>
+    <li><a href="transaksi.php">Transaksi</a></li>
+    <li><a href="laporan.php">Laporan</a></li>
+    <li class="logout"><a href="logout.php" onclick="return confirm('Yakin ingin keluar?')">Keluar</a></li>
+</ul>
